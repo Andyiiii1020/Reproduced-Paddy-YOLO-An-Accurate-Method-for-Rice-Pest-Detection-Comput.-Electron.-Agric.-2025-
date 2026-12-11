@@ -222,6 +222,11 @@ kaggle datasets download -d <owner>/r2000-16cls -p raw_data/ --unzip
 # 方式二：直接使用仓库内 R2000/（已含 images/ labels/ splits/）
 ```
 
+> **方式三（推荐）：Release 附件下载**
+> 数据集压缩包体积约 111.8 MB，超过 git 单文件 100 MB 限制，故以 **Release 资产** 形式提供：
+> 仓库 **Releases → `r2000-dataset` → `R2000.zip`**
+> 直链：`https://github.com/Andyiiii1020/Reproduced-Paddy-YOLO-An-Accurate-Method-for-Rice-Pest-Detection-Comput.-Electron.-Agric.-2025-/releases/download/r2000-dataset/R2000.zip`
+
 ### 5.3 生成五折划分
 
 ```bash
