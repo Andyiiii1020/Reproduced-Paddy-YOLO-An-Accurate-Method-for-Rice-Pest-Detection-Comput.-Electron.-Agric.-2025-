@@ -1,0 +1,18 @@
+# 大型数据集压缩包（111.8 MB，超过 GitHub 单文件 100 MB 硬限制）
+# 请按 README 中的 Kaggle 链接单独下载，不要提交到仓库
+R2000/R2000.zip
+
+# 论文原文 PDF（约 48 MB，且受版权保护；仓库仅通过 DOI 引用）
+*.pdf
+
+# Jupyter 检查点
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统/编辑器杂项
+.DS_Store
+Thumbs.db

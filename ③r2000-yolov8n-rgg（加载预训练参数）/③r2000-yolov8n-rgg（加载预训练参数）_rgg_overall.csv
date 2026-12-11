@@ -1,0 +1,2 @@
+result,n_folds,precision,recall,mAP50,mAP50_95,F1,TPI_ms,GFLOPs
+overall,5,0.5864,0.5602,0.5745,0.3922,0.5715,3.772,7.702
